@@ -4,7 +4,7 @@
 // Frontend connected to Java Backend
 // ==========================================
 
-const API_BASE = "http://localhost:8080/api";
+const API_BASE = "https://spendwise-backend-7bwf.onrender.com/api";
 
 const categories = [
     "Food",
