@@ -1,0 +1,9 @@
+2026-12-03	Food	500.0	bHVuY2g=
+2026-12-03	Travel	200.0	Y29sbGVnZQ==
+2026-12-03	Shopping	300.0	SEJE
+2026-12-03	Entertainment	2000.0	bW92aWU=
+2026-12-03	Food	200.0	c25hY2tz
+2026-12-03	Shopping	300.0	ZHJlc3M=
+2026-12-03	Travel	100.0	bWV0cm8=
+2026-12-03	Shopping	500.0	SSBib3VnaHQgYSBrZXljaGFpbiBhbmQgYSBoYWlyY2xpcA==
+2026-12-03	Food	250.0	
