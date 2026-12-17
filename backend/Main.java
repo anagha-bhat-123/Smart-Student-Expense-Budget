@@ -122,10 +122,13 @@ public class Main {
         loadExpenses();
         loadBudget();
 
-        HttpServer server = HttpServer.create(
-            new InetSocketAddress(8080), 0
-        );
+        int port = Integer.parseInt(
+    System.getenv().getOrDefault("PORT", "8080")
+);
 
+HttpServer server = HttpServer.create(
+    new InetSocketAddress(port), 0
+);
         server.createContext("/api/health", exchange -> {
             if (!prepare(exchange)) return;
             send(exchange, 200,
